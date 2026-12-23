@@ -1,0 +1,8 @@
+name: picker_draft_relay
+version: 0.1.0
+description: Coordinate interrupted image selection with persistent draft identifiers and retryable recovery callbacks.
+repository: https://github.com/kalai7788/picker_draft_relay
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dev_dependencies:
+  test: ^1.25.0
